@@ -23,3 +23,6 @@ It’s universally accepted that being listed in DMOZ will help a website but ex
 
 This is the “original” web directory and consider by many to be essential. Don’t be put off by the long waits for reviews, despite the shortage of editors, quality websites are being added on a regular basis.
 
+As of Mar 17, 2017, dmoz.org is no longer available. 
+
+The editors have set up a static mirror [Here](http://dmoztools.net/). 
